@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[English](Home)**
 
 * [The abbey as a game](The-abbey)
 * [From the Z80 to the 6502](From-Z80-to-6502)
@@ -21,5 +21,30 @@
 * [Building and certification](Building)
 * [Graphics and tools](Graphics)
 * [Glossary](Glossary)
+
+**[Español](Inicio)**
+
+* [El juego](El-juego)
+* [Del Z80 al 6502](Del-Z80-al-6502)
+* [Mapa de memoria](Mapa-de-memoria)
+* [Arranque y bucle principal](Bucle-principal)
+* [El reloj y las ceremonias](Reloj)
+* [Las salas y el motor isométrico](Motor-isometrico)
+* [Los personajes y su movimiento](Personajes)
+* [Los sprites y la pantalla](Sprites-y-pantalla)
+* [Alturas y búsqueda de caminos](Caminos)
+* [La mente de los monjes](Monjes)
+* [Objetos, puertas y el espejo](Objetos)
+* [El texto y el marcador](Texto)
+* [El sonido](Sonido)
+* [La plataforma del Commodore 64](Plataforma-C64)
+* [El Commodore 128](Commodore-128)
+* [El Commodore P500](Commodore-P500)
+* [La carga: cinta y discos](Carga)
+* [Presentación y final](Pergaminos)
+* [Construcción y certificación](Construccion)
+* [Gráficos y herramientas](Graficos)
+* [Glosario](Glosario)
+* [Índice de rutinas](Indice-de-rutinas)
 
 [abbeyofcrime.com](https://abbeyofcrime.com)
