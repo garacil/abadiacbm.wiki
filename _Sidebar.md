@@ -20,6 +20,7 @@
 * [Presentation and ending](Parchments)
 * [Building and certification](Building)
 * [Graphics and tools](Graphics)
+* [My tools](Tools)
 * [Glossary](Glossary)
 
 **[Español](Inicio)**
@@ -44,6 +45,7 @@
 * [Presentación y final](Pergaminos)
 * [Construcción y certificación](Construccion)
 * [Gráficos y herramientas](Graficos)
+* [Mis herramientas](Herramientas)
 * [Glosario](Glosario)
 * [Índice de rutinas](Indice-de-rutinas)
 
